@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+q#!/usr/bin/env bash
 #
 # Structure: Cell Types
 # Ref: https://www.freqtrade.io/
@@ -149,6 +149,9 @@ if [[ "$1" == "listing" ]]; then
 
 else
 #elif [[ "${RERUN_RUNNER}" != "true" ]]; then
+
+  ls -al user_data/ft_client/test_client
+  #python app.py output.txt && cat results/output.txt
 
   echo -e "\n$hr\nTEST CCXT\n$hr"
   python user_data/ft_client/test_client/test_client.py
