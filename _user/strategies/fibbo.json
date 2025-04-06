@@ -29,7 +29,7 @@
       "buy_swing_period": 50,
       "period": 14,
       "smoothD": 3,
-      "buy_additional_indicator": "MACD"
+      "buy_additional_indicator": "BB"
     },
     "sell": {
       "sell_additional_indicator": "NONE",
@@ -50,5 +50,5 @@
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-04-06 13:16:08.818300+00:00"
+  "export_time": "2025-04-06 17:02:35.809681+00:00"
 }
