@@ -45,7 +45,7 @@ $True Prime Pairs:
 Thus in short this is all about a method that we called as the ***[19 vs 18 Scenario](https://eq19.github.io/grammar/identition/#the-77-principles)*** of mapping [the quantum way](https://www.google.com/search?q=eQuantum) within a huge of [primes objects](https://github.com/eq19) (5 to 19) by [lexering](https://en.wikipedia.org/wiki/Lexer_generator) (11) the un[grammar](https://en.wikipedia.org/wiki/Grammar)ed feed (7) and [parsering](https://en.wikipedia.org/wiki/Comparison_of_parser_generators) (13) across [syntax](https://en.wikipedia.org/wiki/Syntax) (17). 
 
 ```note
-The number 36 is a composite. Here are some of the other points taken from  _([Prime Curios!](https://primes.utm.edu/curios/page.php?number_id=36)_.
+The number 36 is a composite. Here are some of the other points taken from  _([Prime Curios!](https://t5k.org/curios/page.php?number_id=270))_.
 - The exact number of ways to partition the integer 36 is prime.
 - The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19). [McCranie]
 - The smallest square that is the sum of a twin prime pair {17, 19}. [Trotter]
