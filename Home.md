@@ -190,10 +190,6 @@ Euler's identity is considered to be an exemplar of deep mathematical beauty as 
 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://eq19.github.io/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://eq19.github.io/identition/). 
 
-```tip
-{{ site.github.latest_release.body }}
-```
-
 [![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://eq19.github.io/exponentiation/#parsering-structure)
 
 This behaviour finaly brings us to a suggestion that the dimension in string theory are linked with ***the prime distribution level*** as indicated by the _[self repetition](https://eq19.github.io/exponentiation/#self-repetition)_ on MEC30.
@@ -256,6 +252,10 @@ According to the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model_o
 So the 36 should behave as a central. Therefore the total files that inherited from this scheme will be `1 + 7 + 29 = 37` including [one (1) main page](https://eq19.github.io). 
 
 ## Identition Zones
+
+```tip
+{{ site.github.latest_release.body }}
+```
 
 ***109 = 29th prime = (10th prime)th prime***
 
