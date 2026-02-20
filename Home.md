@@ -129,7 +129,6 @@ Meanwhile obtaining the non complex numbers it is easier to look at a graph like
 
 And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
 
-## 
 
 The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
 
@@ -173,8 +172,6 @@ On the other hand, the possibility of obtaining the function of the distribution
 
 Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
 
-## Exponentiation Zones
-
 _[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an intriguing connection between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
 
 ```note
@@ -198,6 +195,8 @@ The finiteness position of Euler's identity by the said _MEC30_ opens up the pos
 ```
 
 [![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://eq19.github.io/exponentiation/#parsering-structure)
+
+## Exponentiation Zones
 
 This behaviour finaly brings us to a suggestion that the dimension in string theory are linked with ***the prime distribution level*** as indicated by the _[self repetition](https://eq19.github.io/exponentiation/#self-repetition)_ on MEC30.
 
