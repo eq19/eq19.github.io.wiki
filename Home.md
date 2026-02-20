@@ -109,7 +109,7 @@ So there would be the empty spaces for `18 - 7 = 11` numbers. By our project the
 
 [![extended branes](https://github.com/eq19/maps/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://eq19.github.io/multiplication/)
 
-As you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
+This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 
 ## Multiplication Zones
 
