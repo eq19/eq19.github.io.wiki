@@ -129,7 +129,7 @@ Meanwhile obtaining the non complex numbers it is easier to look at a graph like
 
 And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
 
-## Exponentiation Zones
+## 
 
 The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
 
@@ -173,7 +173,7 @@ On the other hand, the possibility of obtaining the function of the distribution
 
 Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
 
-## Identition Zones
+## Exponentiation Zones
 
 _[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an intriguing connection between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
 
@@ -211,7 +211,7 @@ This behaviour finaly brings us to a suggestion that the dimension in string the
 
 By the _[identition zones](https://eq19.github.io/identition/)_ we are going to discuss in detail how this reversal behaviour of 8-dimensions is converting the 11 dimensions to `7 x 11 = 77` partitions.
 
-## Parsering Structure
+## Identition Zones
 
 This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it self behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
 
