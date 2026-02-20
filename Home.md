@@ -113,10 +113,10 @@ This path is being applied as you can find on the left sidebar. (Please change t
 
 ## Multiplication Zones
 
-Instead of a proved formula we came to an expression called ***zeta function*** that first appeared in a paper in 1737 entitled _Variae observationes circa series infinitas_. 
+As you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
 
 ```tip
-This expression states that the sum of the zeta function is equal to the product of the reciprocal of one minus the reciprocal of primes to the powers. But what has this got to do with the primes?  The answer is in the following product taken over the primes p (discovered by _[Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler)_):
+Instead of a proved formula we came to an expression called ***zeta function*** that first appeared in a paper in 1737 entitled _Variae observationes circa series infinitas_. This expression states that the sum of the zeta function is equal to the product of the reciprocal of one minus the reciprocal of primes to the powers. But what has this got to do with the primes?  The answer is in the following product taken over the primes p (discovered by _[Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler)_):
 ```
 
 ![zeta function](https://user-images.githubusercontent.com/8466209/219739322-ebdc1916-249a-49da-8ded-ce0fe1205550.png)
