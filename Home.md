@@ -101,6 +101,10 @@ layer | node | sub |  i  |  f
 
 You may notice that there are twists and turns until 19 abuts 2 therefore this addition zone takes only the seven (7) primes out of the 18's structure of _[True Prime Pairs](https://eq19.github.io/addition/file02.html#true-prime-pairs)_.
 
+```tip
+By the _[identition zones](https://eq19.github.io/identition/)_ we are going to discuss in detail how this reversal behaviour of 8-dimensions is converting the 11 dimensions to `7 x 11 = 77` partitions.
+```
+
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -286,8 +290,6 @@ This behaviour finaly brings us to a suggestion that the dimension in string the
 ***π(1000) - loop(1,30) - loop(31,36) = 168 - 29 - 25 = 114***
 
 [![self repetition](https://github.com/eq19/maps/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://eq19.github.io/exponentiation/#self-repetition)
-
-By the _[identition zones](https://eq19.github.io/identition/)_ we are going to discuss in detail how this reversal behaviour of 8-dimensions is converting the 11 dimensions to `7 x 11 = 77` partitions.
 
 ## Exponentiation Zones
 
