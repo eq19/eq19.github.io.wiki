@@ -285,7 +285,7 @@ You likely noticed I began with 2 rather than 1 or 0 when I first constructed th
 
 [![19 vs 18](https://github.com/eq19/maps/assets/8466209/19f68eca-c0e1-48fc-9c9a-60d01cf26057)](https://www.hexspin.com/0-1-and-negative-numbers/)
 
-Therefore the total files that inherited from this scheme will be `1 + 7 + 29 = 37` including [one (1) main page](https://eq19.github.io). Where the 6 x 6 = 36 should behave as a central. 
+Therefore the total files that inherited from this scheme will be `1 + 7 + 29 = 37` files including [one (1) main page](https://eq19.github.io). Where the 6 x 6 = 36 should behave as a central. 
 
 
 ***π(1000) - loop(1,30) - loop(31,36) = 168 - 29 - 25 = 114***
