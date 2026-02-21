@@ -175,7 +175,7 @@ Similarly, I have a six colored dice in the form of the hexagon.  If I take a kn
 So there would be the empty spaces for `18 - 7 = 11` numbers. By our project these spaces will be _[unified](https://eq19.github.io/exponentiation/#god-particle)_ by all of the eleven (11) members of ***[identition zones](https://eq19.github.io/identition/)***.
 
 ```tip
-By the _[multiplication zones](https://eq19.github.io/multiplication/)_ onwards we are going to discuss in detail how this reversal behaviour of 8-dimensions is converting the 11 dimensions to `7 x 11 = 77` partitions.
+By the _[multiplication zones](https://eq19.github.io/#multiplication-zones)_ onwards we are going to discuss in detail how this reversal behaviour of 8-dimensions is converting the 11 dimensions to `7 x 11 = 77` partitions.
 ```
 
 ***(11x7) + (29+11) + (25+6) + (11+7) + (4+1) = 77+40+31+18+5 = 171***
