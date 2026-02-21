@@ -357,9 +357,9 @@ If we take the Modulo 30 Prime Spiral Sieve and expand it to ***Modulo 360***, w
 
 [![16 squares](https://github.com/eq19/maps/assets/8466209/efe55c6d-926c-47bb-80db-7d892eb3f103)](https://www.primesdemystified.com/)
 
-## Identition Zones
-
 A thirt, equivalent to one rotation around the _[Prime Spiral Sieve](https://www.primesdemystified.com/)_ is like a mile marker on the prime number highway.
+
+## Identition Zones
 
 ***π(Φ x (329 + 289)) = π(Φ x 618) = π(1000) = 168 = 169 - 1***
 
