@@ -359,7 +359,7 @@ If we take the Modulo 30 Prime Spiral Sieve and expand it to ***Modulo 360***, w
 
 ## Identition Zones
 
-A thirt, equivalent to one rotation around the [Prime Spiral Sieve](https://www.primesdemystified.com/) is like a mile marker on the prime number highway.
+A thirt, equivalent to one rotation around the _[Prime Spiral Sieve](https://www.primesdemystified.com/)_ is like a mile marker on the prime number highway.
 
 ***π(Φ x (329 + 289)) = π(Φ x 618) = π(1000) = 168 = 169 - 1***
 
