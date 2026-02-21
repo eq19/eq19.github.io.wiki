@@ -423,7 +423,7 @@ Nothing is going to be easly about the nature of prime numbers but they demonstr
 **[eQuantum Project](https://github.com/eq19)**   
 Copyright © 2023-2026
 
-Reference:
+References:
 * [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
 * [Mersenne Prime](https://en.wikipedia.org/wiki/Mersenne_prime)
 * [The Prime Hexagon](https://youtu.be/fQL4KRH3wUQ)
