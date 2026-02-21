@@ -358,7 +358,7 @@ A thirt, in case you're wondering, is a useful unit of measure when discussing i
 
 ## Identition Zones
 
-***π(1000) = π(Φ x 618) = 168***
+***π(Φ x (329 + 289)) = π(Φ x 618) = π(1000) = 168 = 169 - 1***
 
 [![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
 
