@@ -72,7 +72,7 @@ layer | node | sub |  i  |  f
       |  2   |     |  5  | (7)
       |      |  3  +-----+
       |      |     |  6  |
-------+------+-----+-----+------      } (36)
+------+------+-----+-----+------      } (36) ✓
       |      |     |  7  |
       |      |  4  +-----+
       |  3   |     |  8  | (11)
@@ -90,7 +90,7 @@ layer | node | sub |  i  |  f
       |  5   |     |  14 | (17)
       |      |-----+-----+
       |      |     |  15 |
-  3   +------+  8  +-----+-----       } (36)
+  3   +------+  8  +-----+-----       } (36) ✓
       |      |     |  16 |
       |      |-----+-----+
       |  6   |     |  17 | (19)
@@ -105,7 +105,7 @@ You may notice that there are twists and turns until 19 abuts 2 therefore this a
 ***There are 7 hidden dimensions in 11-d Supergravity, which is the low energy approximation to M theory, which also has 7 hidden dimensions***. _([Prime Curios!](https://t5k.org/curios/page.php?curio_id=20686))_
 ```
 
-```
+```scss
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
  
@@ -121,7 +121,7 @@ layer | node | sub |  i  |  f
       |      +-----+-----+                           |
       |  2   |     |  5  | (7)                       |
       |      |  3  +-----+                           |
-      |      |     |  6  |                          11s
+      |      |     |  6  |                          11s ✓
 ------+------+-----+-----+------      } (36)         |
       |      |     |  7  |                           |
       |      |  4  +-----+                           |
@@ -358,6 +358,50 @@ If we take the Modulo 30 Prime Spiral Sieve and expand it to ***Modulo 360***, w
 A thirt, equivalent to one rotation around the _[Prime Spiral Sieve](https://www.primesdemystified.com/)_ is like a mile marker on the prime number highway.
 
 ## Identition Zones
+
+```scss
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+ 
+layer | node | sub |  i  |  f
+------+------+-----+----------
+      |      |     |  1  | --------------------------
+      |      |  1  +-----+                           |    
+      |  1   |     |  2  | (5)                       |
+      |      |-----+-----+                           |
+      |      |     |  3  |                           |
+  1   +------+  2  +-----+----                       |
+      |      |     |  4  |                           |
+      |      +-----+-----+                           |
+      |  2   |     |  5  | (7)                       |
+      |      |  3  +-----+                           |
+      |      |     |  6  |                          11s
+------+------+-----+-----+------      } (36)         |
+      |      |     |  7  |                           |
+      |      |  4  +-----+                           |
+      |  3   |     |  8  | (11)                      |
+      |      +-----+-----+                           |
+      |      |     |  9  |                           |
+  2   +------|  5  +-----+-----                      |
+      |      |     |  10 |                           |
+      |      |-----+-----+                           |
+      |  4   |     |  11 | (13) ---------------------
+      |      |  6  +-----+
+      |      |     |  12 |---------------------------
+------+------+-----+-----+------------               |
+      |      |     |  13 |                           |
+      |      |  7  +-----+                           |
+      |  5   |     |  14 | (17)                      |
+      |      |-----+-----+                           |
+      |      |     |  15 |                           7s
+  3   +------+  8  +-----+-----       } (36)         |
+      |      |     |  16 |                           |
+      |      |-----+-----+                           |
+      |  6   |     |  17 | (19)                      |
+      |      |  9  +-----+                           |
+      |      |     |  18 | ---------- 168® »---------
+------|------|-----+-----+------
+```
 
 The Golden Ratio "symbolically links each new generation to its ancestors, preserving the continuity of relationship as the means for retracing its lineage."
 
