@@ -189,7 +189,7 @@ Including the 1st (2) and 2nd prime (3) all together will have a total of ***168
 The number of primes less than or equal to a thousand (π(1000) = 168) equals the number of hours in a week (7 * 24 = 168).
 ```
 
-![](https://github.com/user-attachments/assets/12855544-e258-4c0e-ba8b-6b49ad01cdc8)
+![](https://github.com/user-attachments/assets/4d6d1215-8929-451c-a056-e3d2ca6719df)
 
 Here we would like to explain the way of said prime identity on getting the [arithmetic expression](https://youtu.be/S9oPqBeSsZA) of an ***individual unit identity*** such as a taxicab number below.
 
