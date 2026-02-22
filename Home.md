@@ -359,7 +359,7 @@ A thirt, equivalent to one rotation around the _[Prime Spiral Sieve](https://www
 
 ## Identition Zones
 
-The process above can also be iterated "outwards" using True Prime Pairs. The following figure illustrates the process of iterative division that lead into successive Golden ratios.
+The process above can also be iterated using _[True Prime Pairs](https://eq19.github.io/addition/spin1/)_. The following illustrates the process of iterative division that lead into successive Golden ratios.
 
 ```scss
 $True Prime Pairs:
