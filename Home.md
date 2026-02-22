@@ -480,6 +480,17 @@ By our project, these 37 files are located within _[the wiki of main repository]
 
 This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it self behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
 
+```note
+***There are 8 different types of tiny particles, or 'states', that we can find in a special kind of space that has 6 dimensions*** and involves both real and imaginary numbers. These particles include:
+- ***The Higgs field***, which doesn't spin and is represented by 0.
+- ***Fermions***, which are particles like electrons, having a spin of plus or minus a half.
+- ***Bosons***, like photons, which have a spin of plus or minus 1.
+- ***Anti-fermions***, which are like fermions but have a spin of plus or minus two-thirds.
+- ***The graviton***, believed to be responsible for gravity, with a spin of 2.
+
+***In a diagram at the top left, this 6-dimensional space is shown to be curved***. In another diagram at the bottom right, we see two waves that are perpendicular to each other, representing the motion of a particle in a 'Dirac harmonic oscillator' – a concept in quantum mechanics. _([Physics In History](https://twitter.com/PhysInHistory/status/1739158977089274165))_
+```
+
 ***36th prime - 30th prime = 151 - 113 = 1 + 37***
 
 ![Defining the Prime Hexagon](https://user-images.githubusercontent.com/8466209/282279534-a448cd09-3d5e-4006-a84d-2574f7ed85c3.png)
