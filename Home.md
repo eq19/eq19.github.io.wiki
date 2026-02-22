@@ -8,6 +8,107 @@ This presentation was inspired by [theoretical works](https://github.com/eq19/ma
 
 ## Addition Zones
 
+Below is the list of primes spin along with their position, the polarity of the number, and the prime hexagon's overall rotation [within 1000 numbers](https://github.com/tsgallion/prime-hexagon/blob/master/tests/good-0000-1000-01.txt).
+
+```note
+[The Prime Hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician _[Tad Gallion](https://www.hexspin.com/about-me/)_. A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered _([GitHub: kaustubhcs/prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+```
+
+```csv
+5, 2, 1, 0
+7, 3, 1, 0
+11, 4, 1, 0
+13, 5, 1, 0
+17, 0, 1, 1
+19, 1, 1, 1
+23, 2, 1, 1
+29, 2, -1, 1
+31, 1, -1, 1
+37, 1, 1, 1
+41, 2, 1, 1
+43, 3, 1, 1
+47, 4, 1, 1
+53, 4, -1, 1
+59, 4, 1, 1
+61, 5, 1, 1
+67, 5, -1, 1
+71, 4, -1, 1
+73, 3, -1, 1
+79, 3, 1, 1
+83, 4, 1, 1
+89, 4, -1, 1
+97, 3, -1, 1
+101, 2, -1, 1
+103, 1, -1, 1
+107, 0, -1, 1
+109, 5, -1, 0
+113, 4, -1, 0
+127, 3, -1, 0
+131, 2, -1, 0
+137, 2, 1, 0
+139, 3, 1, 0
+149, 4, 1, 0
+151, 5, 1, 0
+157, 5, -1, 0
+163, 5, 1, 0
+167, 0, 1, 1
+173, 0, -1, 1
+179, 0, 1, 1
+181, 1, 1, 1
+191, 2, 1, 1
+193, 3, 1, 1
+197, 4, 1, 1
+199, 5, 1, 1
+211, 5, -1, 1
+223, 5, 1, 1
+227, 0, 1, 2
+229, 1, 1, 2
+233, 2, 1, 2
+239, 2, -1, 2
+241, 1, -1, 2
+251, 0, -1, 2
+257, 0, 1, 2
+263, 0, -1, 2
+269, 0, 1, 2
+271, 1, 1, 2
+277, 1, -1, 2
+281, 0, -1, 2
+283, 5, -1, 1
+293, 4, -1, 1
+307, 3, -1, 1
+311, 2, -1, 1
+313, 1, -1, 1
+317, 0, -1, 1
+331, 5, -1, 0
+337, 5, 1, 0
+347, 0, 1, 1
+349, 1, 1, 1
+353, 2, 1, 1
+359, 2, -1, 1
+367, 1, -1, 1
+373, 1, 1, 1
+379, 1, -1, 1
+383, 0, -1, 1
+389, 0, 1, 1
+397, 1, 1, 1
+401, 2, 1, 1
+409, 3, 1, 1
+419, 4, 1, 1
+421, 5, 1, 1
+431, 0, 1, 2
+433, 1, 1, 2
+439, 1, -1, 2
+443, 0, -1, 2
+449, 0, 1, 2
+457, 1, 1, 2
+461, 2, 1, 2
+463, 3, 1, 2
+467, 4, 1, 2
+479, 4, -1, 2
+487, 3, -1, 2
+491, 2, -1, 2
+499, 1, -1, 2
+
 Here we would like to explain the way of said prime identity on getting the [arithmetic expression](https://youtu.be/S9oPqBeSsZA) of an ***individual unit identity*** such as a taxicab number below.
 
 ```note
