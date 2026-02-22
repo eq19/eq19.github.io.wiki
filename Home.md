@@ -205,7 +205,7 @@ These three (3) number are [twin primes](https://en.wikipedia.org/wiki/Twin_prim
 It is the sum of the fourth pair of [twin-primes](https://en.wikipedia.org/wiki/Twin_prime) ([17](https://en.wikipedia.org/wiki/17_(number)) + [19](https://en.wikipedia.org/wiki/19_(number))) _([Wikipedia!](https://en.wikipedia.org/wiki/36_(number)))_.
 ```
 
-```scss
+```
 $True Prime Pairs:
  (5,7), (11,13), (17,19)
  
@@ -238,7 +238,7 @@ The number 36 is a composite. Here are some of the other points taken from  _([P
 
 ***Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)***
 
-```scss
+```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
  
@@ -288,7 +288,7 @@ You may notice that there are twists and turns until 19 abuts 2 therefore this a
 ***There are 7 hidden dimensions in 11-d Supergravity, which is the low energy approximation to M theory, which also has 7 hidden dimensions***. _([Prime Curios!](https://t5k.org/curios/page.php?curio_id=20686))_
 ```
 
-```scss
+```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
  
@@ -542,9 +542,9 @@ A thirt, equivalent to one rotation around the _[Prime Spiral Sieve](https://www
 
 ## Identition Zones
 
-By our project the thirt above is iterated back into _[Additional Zones](https://eq19.github.io/#addition-zones)_. The following illustrates the process of iterative division that lead into successive [Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio).
+By our project the rotation as above is iterated back into _[Additional Zones](https://eq19.github.io/#addition-zones)_. The following illustrates the process of iterative division that lead into successive [Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio).
 
-```scss
+```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
  
