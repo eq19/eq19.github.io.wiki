@@ -470,7 +470,7 @@ You likely noticed I began with 2 rather than 1 or 0 when I first constructed th
 
 Therefore the total files that inherited from this scheme will be `1 + 7 + 29 = 37` files including [one (1) main page](https://eq19.github.io). Where the `6 x 6 = 36` should behave as a central. 
 
-***109 = 29th prime = (10th prime)th prime***
+***102 + 7 = 109 = 29th prime = (10th prime)th prime***
 
 [![self repetition](https://github.com/eq19/maps/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://eq19.github.io/multiplication)
 
