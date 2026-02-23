@@ -562,7 +562,7 @@ During this interchange, the two 16-plets will be crossing over and farther apar
 By our project the rotation as above is iterated back into [Additional Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
 
 ```tip
-The [Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle) is in someways a 3D version of the _[Mobius strip](https://en.wikipedia.org/wiki/M%C3%B6bius_strip)_ and ***even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension***. Suppose for clarification that we adopt time as that fourth dimension.
+The ***[Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle)*** is in someways a 3D version of the _[Mobius strip](https://en.wikipedia.org/wiki/M%C3%B6bius_strip)_ and ***even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension***. Suppose for clarification that we adopt time as that fourth dimension.
 ```
 
 ```
