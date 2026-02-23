@@ -657,7 +657,7 @@ We apply these generators to the rest of the space, and find that it breaks down
 {{ site.github.latest_release.body }}
 ```
 
-***π(1000) - loop(1,30) - loop(31,36) = 168 - 29 - 25 = 114***
+***π(1000) - loop(1,30) - loop(31,36) = 168 - 29 - 25 = 114 = π(1 + 618)***
 
 [![IMG_20240114_014704](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)](https://eq19.github.io/grammar/identition/#the-77-principles)
 
