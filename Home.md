@@ -646,12 +646,12 @@ I wondered if that property might hold for the incremental powers of phi as well
 The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
 
 ```note
-We apply these generators to the rest of the space, and find that it breaks down into the SU(3)c representations of exactly ***three generations of quarks and leptons***.
+The (3) layers represents generation in the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model) of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.
 ```
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://eq19.github.io/grammar/identition/)
 
-The (3) layers represents generation in the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model) of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.
+We apply these generators to the rest of the space, and find that it breaks down into the SU(3)c representations of exactly ***three generations of quarks and leptons***.
 
 ```tip
 {{ site.github.latest_release.body }}
