@@ -651,7 +651,7 @@ The (3) layers represents generation in the [Standard Model](https://en.wikipedi
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://eq19.github.io/grammar/identition/)
 
-We apply these generators to the rest of the space, and find that it breaks down into the SU(3)c representations of exactly ***three generations of quarks and leptons***.
+We apply these generators to the rest of the space, and find that it breaks down into the _[SU(3)c representations](https://en.wikipedia.org/wiki/Clebsch%E2%80%93Gordan_coefficients_for_SU(3))_ of exactly ***three generations of quarks and leptons***.
 
 ```tip
 {{ site.github.latest_release.body }}
