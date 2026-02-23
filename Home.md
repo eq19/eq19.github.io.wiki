@@ -559,7 +559,7 @@ During this interchange, the two 16-plets will be crossing over and farther apar
 
 ## Identition Zones
 
-By our project the rotation as above is iterated back into _[Additional Zones](https://eq19.github.io/#addition-zones)_. The following illustrates the process of iterative division that lead into successive [Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio).
+By our project the rotation as above is iterated back into _[Additional Zones](https://eq19.github.io/#addition-zones)_. This process brings the concept of higher dimensions that lead into successive [Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio).
 
 ```
 $True Prime Pairs:
