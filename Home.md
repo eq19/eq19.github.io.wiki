@@ -655,11 +655,19 @@ I wondered if that property might hold for the incremental powers of phi as well
 
 The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
 
-```note
+```tip
 The (3) layers represents generation in the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model) of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.
 ```
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://eq19.github.io/grammar/identition/)
+
+In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression
+
+```note
+One of the most promising attempts to go beyond the standard model of particle physics is superstring theory. As it is well known, special relativity fused time and space together, then came general relativity and introduced a curvature to space-time. Kaluza and later on Klein added one more dimension to the classical four in order to unify general relativity and electromagnetism. The dimensionality of space-time plays a paramount role in the theoretical physics of unification and has led to the introduction of the 26 dimensions of string theory, the 10 dimensions of superstring theory, and finally the heterotic string theory with the dimensional hierarchy 4, 6, 10, 16 and 26
+```
+
+[![Pascal Octonion](https://github.com/eq19/maps/assets/8466209/bafeea01-1add-4546-96de-21213950cad6)](https://theoryofeverything.org/theToE/2013/11/15/another-look-at-integrating-the-pascal-triangle-to-clifford-algebra-e8-lie-algebragroups-octonions-and-particle-physics-standard-model/)
 
 We apply these generators to the rest of the space, and find that it breaks down into the _[SU(3)c representations](https://en.wikipedia.org/wiki/Clebsch%E2%80%93Gordan_coefficients_for_SU(3))_ of exactly ***three generations of quarks and leptons***.
 
