@@ -562,7 +562,7 @@ During this interchange, the two 16-plets will be crossing over and farther apar
 By our project the rotation as above is iterated back into _[Additional Zones](https://eq19.github.io/#addition-zones)_. This process brings the concept of higher dimensions that lead into successive [Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio).
 
 ```note
-The Klein bottle is in someways a 3D version of the Mobius strip and even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension.
+The [Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle) is in someways a 3D version of the Mobius strip and even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension.
 - In [mathematics](https://en.wikipedia.org/wiki/Mathematics), the Klein bottle ([/ˈklaɪn/](https://en.wikipedia.org/wiki/Help:IPA/English)) is an example of a [non-orientable](https://en.wikipedia.org/wiki/Orientability) [surface](https://en.wikipedia.org/wiki/Surface_(topology)); that is, informally, a one-sided surface which, if traveled upon, could be followed back to the point of origin while flipping the traveler upside down.
 - More formally, the Klein bottle is a [two-dimensional](https://en.wikipedia.org/wiki/Two-dimensional) [manifold](https://en.wikipedia.org/wiki/Manifold) on which one cannot define a [normal vector](https://en.wikipedia.org/wiki/Normal_vector) at each point that varies [continuously](https://en.wikipedia.org/wiki/Continuous_function) over the whole manifold.
 - Other related non-orientable surfaces include the [Möbius strip](https://en.wikipedia.org/wiki/M%C3%B6bius_strip) and the [real projective plane](https://en.wikipedia.org/wiki/Real_projective_plane). 
