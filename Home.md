@@ -671,6 +671,8 @@ One of the most promising attempts to go beyond the standard model of particle p
 
 We apply these generators to the rest of the space, and find that it breaks down into the _[SU(3)c representations](https://en.wikipedia.org/wiki/Clebsch%E2%80%93Gordan_coefficients_for_SU(3))_ of exactly ***three generations of quarks and leptons***.
 
+We apply these progression to the rest of the space, and find that the breakdown of three generations of quarks and leptons are fit into our four zones as we have discussed.
+
 ```tip
 {{ site.github.latest_release.body }}
 ```
