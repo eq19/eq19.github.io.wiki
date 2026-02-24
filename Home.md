@@ -669,9 +669,7 @@ One of the most promising attempts to go beyond the standard model of particle p
 
 [![Pascal Octonion](https://github.com/eq19/maps/assets/8466209/bafeea01-1add-4546-96de-21213950cad6)](https://theoryofeverything.org/theToE/2013/11/15/another-look-at-integrating-the-pascal-triangle-to-clifford-algebra-e8-lie-algebragroups-octonions-and-particle-physics-standard-model/)
 
-We apply these generators to the rest of the space, and find that it breaks down into the _[SU(3)c representations](https://en.wikipedia.org/wiki/Clebsch%E2%80%93Gordan_coefficients_for_SU(3))_ of exactly ***three generations of quarks and leptons***.
-
-We apply these progression to the rest of the space, and find that the breakdown of three generations of quarks and leptons are fit into our four zones as we have discussed.
+We apply this progression to the rest of the space, and find that the breakdown of the three (3) generations are fit into our four (4) zones as we have discussed.
 
 ```tip
 {{ site.github.latest_release.body }}
