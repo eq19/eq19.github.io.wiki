@@ -664,7 +664,11 @@ The (3) layers represents generation in the [Standard Model](https://en.wikipedi
 In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression
 
 ```note
-One of the most promising attempts to go beyond the standard model of particle physics is superstring theory. As it is well known, special relativity fused time and space together, then came general relativity and introduced a curvature to space-time. Kaluza and later on Klein added one more dimension to the classical four in order to unify general relativity and electromagnetism. The dimensionality of space-time plays a paramount role in the theoretical physics of unification and has led to the introduction of the 26 dimensions of string theory, the 10 dimensions of superstring theory, and finally the heterotic string theory with the dimensional hierarchy 4, 6, 10, 16 and 26
+One of the most promising attempts to go beyond the standard model of particle physics is superstring theory.
+- As it is well known, special relativity fused time and space together, then came general relativity and introduced a curvature to space-time.
+- Kaluza and later on Klein added one more dimension to the classical four in order to unify general relativity and electromagnetism.
+
+The dimensionality of space-time plays a paramount role in the theoretical physics of unification and has led to the introduction of the 26 dimensions of string theory, the 10 dimensions of superstring theory, and finally the heterotic string theory with the dimensional hierarchy 4, 6, 10, 16 and 26
 ```
 
 [![Pascal Octonion](https://github.com/eq19/maps/assets/8466209/bafeea01-1add-4546-96de-21213950cad6)](https://theoryofeverything.org/theToE/2013/11/15/another-look-at-integrating-the-pascal-triangle-to-clifford-algebra-e8-lie-algebragroups-octonions-and-particle-physics-standard-model/)
