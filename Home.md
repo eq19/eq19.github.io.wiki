@@ -543,6 +543,8 @@ Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/364416
 
 [![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)](https://en.wikipedia.org/wiki/Talk:Standard_Model/Archive_2)
 
+The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
+
 The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
 
 |QUARKS|no|LEPTONS|no|GAUGE AND HIGGS BOSONS|no|
