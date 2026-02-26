@@ -541,7 +541,7 @@ Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/364416
 
 [![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)](https://en.wikipedia.org/wiki/Talk:Standard_Model/Archive_2)
 
-[The (3) layers](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb) represents generation in the _[particle objects](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb)_ of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.
+The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
 
 |QUARKS|no|LEPTONS|no|GAUGE AND HIGGS BOSONS|no|
 |------|---|------|----|--|--|
@@ -552,7 +552,7 @@ Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/364416
 |b| 5|$$\\tau^-$$|15|$$H^0$$|25|
 |t| 6|$$\\nu_\\tau$$|16|||
 
-The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
+[The (3) layers](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb) represents generation in the _[particle objects](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb)_ of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.
 
 ***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
 
