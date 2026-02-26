@@ -478,6 +478,18 @@ By our project, these 37 files are located within _[the wiki of main repository]
 
 ## Exponentiation Zones
 
+The cyclic behaviors of MEC30 are represented by the pure numerical of the 8 × 8 square product positions that sets continues infinitely.
+
+```note
+In this one system, represented as an icon, we can see the distribution profile of the prime numbersas well as their products via a chessboard-like model in Fig. 4. This fundamental chewing
+- We show the connection in the MEC 30 mathematically and precisely in the table Fig. 13. The organization of this table is based on the well-known idea of Christian Goldbach.
+- That every even number from the should be the sum of two prime numbers. From now on we call all pairs of prime numbers without “1”, 2, 3, 5 Goldbach couples.
+
+The MEC 30 transforms this idea from Christian Goldbach into the structure of a numerical double strand, into an opposite link of the MEC 30 scale. _([MEC 30 - pdf](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf))_
+```
+
+[![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)](https://eq19.github.io/addition/#77s-structure)
+
 This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it self behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
 
 ```note
