@@ -543,7 +543,11 @@ The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon 
 
 ```note
 ```
+At ordinary energies (a few eV or less), the forces differ greatly. However, at energies available in accelerators, the weak nuclear and electromagnetic (EM) forces become unified. Unfortunately, the energies at which the strong nuclear and electroweak forces become the same are unreachable in any conceivable accelerator. The universe may provide a laboratory, and nature may show effects at ordinary energies that give us clues about the validity of this graph.
+
 [![The Four Fundamental Forces](https://github.com/user-attachments/assets/731865b0-7033-4e1b-a587-0c75c0dcae36)](https://eq19.github.io/#prime-unit-identity)
+
+The relative strengths of the four basic forces vary with distance, and, hence, energy is needed to probe small distances. 
 
 [![T. Morii, C.S. Lim, and S.N. Mukherjee. The Physics of the Standard Model and
 Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg)](https://github.com/eq19/maps/files/13793234/the-physics-of-the-standard-model-and-beyond.pdf)
