@@ -498,6 +498,17 @@ It turns out that quantum string theory always destroys the symmetries of classi
 
 [![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
 
+The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
+
+|QUARKS|no|LEPTONS|no|GAUGE AND HIGGS BOSONS|no|
+|------|---|------|----|--|--|
+|d| 1|$$e^-$$|11|$$g$$|(9)21|
+|u| 2|$$\\nu_e$$|12|$$\\gamma$$|22|
+|s| 3|$$\\mu^-$$|13|$$Z^0$$|23|
+|c| 4|$$\\nu_\\mu$$|14|$$W^+$$|24|
+|b| 5|$$\\tau^-$$|15|$$H^0$$|25|
+|t| 6|$$\\nu_\\tau$$|16|||
+
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
 
 ```note
@@ -546,17 +557,6 @@ The newly discovered Higgs Boson interacts with all the Quarks and the first gro
 [![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)](https://en.wikipedia.org/wiki/Talk:Standard_Model/Archive_2)
 
 The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
-
-The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
-
-|QUARKS|no|LEPTONS|no|GAUGE AND HIGGS BOSONS|no|
-|------|---|------|----|--|--|
-|d| 1|$$e^-$$|11|$$g$$|(9)21|
-|u| 2|$$\\nu_e$$|12|$$\\gamma$$|22|
-|s| 3|$$\\mu^-$$|13|$$Z^0$$|23|
-|c| 4|$$\\nu_\\mu$$|14|$$W^+$$|24|
-|b| 5|$$\\tau^-$$|15|$$H^0$$|25|
-|t| 6|$$\\nu_\\tau$$|16|||
 
 ***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
 
