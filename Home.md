@@ -502,7 +502,7 @@ Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/364416
 The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
 ```
 
-|QUARKS|no|LEPTONS|no|GAUGE AND HIGGS BOSONS|no|
+|6 QUARKS|no|6 LEPTONS|no|7 GAUGE AND HIGGS BOSONS|no|
 |------|---|------|----|--|--|
 |d|19|$$e^-$$|13|$$γ$$|7|
 |u|18|$$ν_e$$|12|$$g$$|5(6)|
