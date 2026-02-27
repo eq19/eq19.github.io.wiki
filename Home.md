@@ -395,7 +395,6 @@ Meanwhile obtaining the non complex numbers it is easier to look at a graph like
 
 And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
 
-
 The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
 
 ```warning
@@ -490,7 +489,7 @@ The MEC 30 transforms this idea from Christian Goldbach into the structure of a 
 
 [![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)](https://eq19.github.io/addition/#77s-structure)
 
-We realized that there are more than one version of Standard Model (SM) being developed. Here we are referring to the one that is match to our prime unit.
+There are more than one version of Standard Model (SM) being developed. Here we are referring to the one that is match to the behaviour of MEC30.
 
 ```note
 The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
