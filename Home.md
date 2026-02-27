@@ -509,7 +509,7 @@ The Weak bosons interact with both Leptons and Quarks, these are responsible for
 |s|17|$$μ^-$$|11|$$H^0$$|4|
 |c|16|$$ν_μ$$|10|$$W^+$$|3|
 |b|15|$$τ^-$$|9|$$W^-$$|2|
-|t|14|$$ν_τ$$|8|$$Z^0$$|[1](https://eq19.github.io/addition/spin1/)|
+|t|14|$$ν_τ$$|8|$$Z^0$$|1|
 
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
 
