@@ -523,7 +523,7 @@ The Weak bosons interact with both Leptons and Quarks, these are responsible for
 
 |QUARKS|no|LEPTONS|no|GAUGE AND HIGGS BOSONS|no|
 |------|---|------|----|--|--|
-|d|19|$$e^-$$|13|$$\\gamma$$|7|
+|d|19|$$e^-$$|13|$$γ$$|7|
 |u|18|$$\\nu_e$$|12|$$g$$|5(6)|
 |s|17|$$\\mu^-$$|11|$$H^0$$|4|
 |c|16|$$\\nu_\\mu$$|10|$$W^+$$|3|
