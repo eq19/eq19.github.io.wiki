@@ -527,7 +527,7 @@ The Weak bosons interact with both Leptons and Quarks, these are responsible for
 |u|18|$$\\nu_e$$|12|$$g$$|5(6)|
 |s|17|$$\\mu^-$$|11|$$H^0$$|4|
 |c|16|$$\\nu_\\mu$$|10|$$W^+$$|3|
-|b|15|$$\\tau^-$$|9|$$W^-$$|2|
+|b|15|$$τ^-$$|9|$$W^-$$|2|
 |t|14|$$\\nu_\\tau$$|8|$$Z^0$$|1|
 
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
