@@ -562,12 +562,6 @@ This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it 
 
 The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon force and exchange are assigned to ***33 and 34*** which are then standing as the ***[lexer](https://eq19.github.io/multiplication/#assigning-a-lexer)*** and ***[parser](https://eq19.github.io/exponentiation/#parsering-structure)***.
 
-***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
-
-[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
-
-This lead to a consequence of _[SU(5) grand unification](https://github.com/eq19/maps/files/14394752/MWmassShiftTalk.pdf)_ ***(assigned to 35)*** showing a complex scalar Higgs boson of 24 gauge groups _[observe mass of W boson](https://www.sciencedirect.com/science/article/pii/S0370269322004403)_ ***(assigned to 36)***.
-
 ```tip
 An overview of the various families of elementary and composite particles, and their interactions. Fermions are on the left, and Bosons are on the right.
 
@@ -582,6 +576,12 @@ According to the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model_o
   - [W±](https://en.wikipedia.org/wiki/W_boson) [Charged weak bosons](https://en.wikipedia.org/wiki/W_and_Z_bosons) (***two (2) types***) – force carriers that mediate the weak force (**id:34**).
 - A second order tensor boson (***spin = 2***) called the [graviton](https://en.wikipedia.org/wiki/Graviton) (G). It has been hypothesised as the force carrier for [gravity](https://en.wikipedia.org/wiki/Gravitational_force) (**id:32**).
 ```
+
+***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
+
+[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
+
+This lead to a consequence of _[SU(5) grand unification](https://github.com/eq19/maps/files/14394752/MWmassShiftTalk.pdf)_ ***(assigned to 35)*** showing a complex scalar Higgs boson of 24 gauge groups _[observe mass of W boson](https://www.sciencedirect.com/science/article/pii/S0370269322004403)_ ***(assigned to 36)***.
 
 [![The exchange of virtual pions](https://user-images.githubusercontent.com/8466209/282278731-ac8438f7-afd4-41f8-8c6a-a41c0d740825.png)](https://eq19.github.io/exponentiation/)
 
