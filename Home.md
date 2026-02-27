@@ -502,12 +502,12 @@ The SM was basically developed in 1970-s. It describes the electromagnetic, weak
 
 |QUARKS|no|LEPTONS|no|GAUGE AND HIGGS BOSONS|no|
 |------|---|------|----|--|--|
-|d| 1|$$e^-$$|11|$$g$$|(9)21|
-|u| 2|$$\\nu_e$$|12|$$\\gamma$$|22|
-|s| 3|$$\\mu^-$$|13|$$Z^0$$|23|
-|c| 4|$$\\nu_\\mu$$|14|$$W^+$$|24|
-|b| 5|$$\\tau^-$$|15|$$H^0$$|25|
-|t| 6|$$\\nu_\\tau$$|16|||
+|d|19|$$e^-$$|13|$$\\gamma$$|7|
+|u|18|$$\\nu_e$$|12|$$g$$|5(6)|
+|s|17|$$\\mu^-$$|11|$$H^0$$|4|
+|c|16|$$\\nu_\\mu$$|10|$$W^+$$|3|
+|b|15|$$\\tau^-$$|9|$$W^-$$|2|
+|t|14|$$\\nu_\\tau$$|8|$$Z^0$$|1|
 
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
 
