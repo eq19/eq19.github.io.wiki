@@ -679,16 +679,16 @@ The first 1000 prime numbers are silently screaming: "Pay attention to us, for w
 ```
 
 ```liquid
-1st layer:
+1st layer (addition):
 It has a total of 1000 numbers
 Total primes = π(1000) = 168 primes
 
-2nd layer:
+2nd layer (multiplication):
 It will start by π(168)+1 as the 40th prime
 It has 100x100 numbers or π(π(10000)) = 201 primes
 Total cum primes = 168 + (201-40) = 168+161 = 329 primes
 
-3rd layer:
+3rd layer (behave exponentially):
 Behave reversal to 2nd layer which has a total of 329 primes
 The primes will start by π(π(π(1000th prime)))+1 as the 40th prime
 This 1000 primes will become 1000 numbers by 1st layer of the next level
