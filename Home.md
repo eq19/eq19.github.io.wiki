@@ -510,6 +510,7 @@ The Weak bosons interact with both Leptons and Quarks, these are responsible for
 |c: Charm|16|$$ν_μ$$: $$μ$$ neutrino|10|$$W^+$$: (+) charged weak boson|3|
 |b: Bottom|15|$$τ^-$$: tau|9|$$W^-$$: (-) charged weak boson|2|
 |t: Top|14|$$ν_τ$$: $$τ$$ neutrino|8|$$Z^0$$: neutral weak boson|1|
+_Reference: [StandardModel](https://github.com/bin-wu-phys/StandardModel/blob/master/python/manual_v2.ipynb) developed by Bin Wu from CERN_
 
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
 
