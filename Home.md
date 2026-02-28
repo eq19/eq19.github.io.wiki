@@ -672,6 +672,27 @@ However, the exact nature of the relationship between primes and the Golden rati
 
 [![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
 
+The mathematically significant Fibonacci sequence defines a set of ratios which can be used to determine probable entry and exit points.
+
+```note
+Simply stated, the Golden Ratio establishes that the small is to the large as the large is to the whole. This is usually applied to proportions between segments.
+- In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression:[![Phi_division_unity](https://github.com/eq19/maps/assets/8466209/485cc8f8-4964-4d82-8fee-e78b38abfb6a)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
+- The side of a pentagon-pentagram can clearly be seen as in relation to its diagonal as 1: (√5 +1)/2 or 1:φ, the Golden Section:[![golden-ratio-pentagram-lr](https://github.com/eq19/maps/assets/8466209/bbc7688d-d656-4a14-97eb-8bb073b41fea)](https://www.cosmic-core.org/free/article-56-geometry-the-golden-ratio-part-1-introduction/)
+- When you draw all the diagonals in the pentagon you end up with the pentagram. The pentagram shows that the Golden Gnomon, and therefore Golden Ratio, are iteratively contained inside the pentagon:[![Phi_Squared_Circle_Mides](https://github.com/eq19/maps/assets/8466209/9afc48e0-326b-47ee-86fd-68697705d187)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
+- There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://eq19.github.io/exponentiation/#hexagonal-patterns)_, just as they do in nature.  The Fibonacci retracement levels are 0.236, 0.382, ***0.618, and 0.786***.[![Fibonacci retracement](https://user-images.githubusercontent.com/36441664/277129518-a7bfc713-40f5-47a5-9a1d-37c3e3fde1ff.png)](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20)
+  - The key Fibonacci ratio of 61.8% is found by dividing one number in the series by the number that follows it. For example, 21 divided by 34 equals 0.6176, and 55 divided by 89 equals about 0.61798.
+  - The 38.2% ratio is discovered by dividing a number in the series by the number located two spots to the right. For instance, 55 divided by 144 equals approximately 0.38194.
+  - The 23.6% ratio is found by dividing one number in the series by the number that is three places to the right. For example, 8 divided by 34 equals about 0.23529.
+  - The 78.6% level is given by the _[square root](https://youtu.be/K-AvE0B1KMw)_ of 61.8%
+- While not officially a Fibonacci ratio, 0.5 is also commonly referenced (50% is derived not from the Fibonacci sequence but rather from the idea that on average stocks retrace half their earlier movements).
+
+This study cascade culminating in the Fibonacci digital root sequence (also period-24). _([Golden Ratio - Articles](https://www.fnb.co.za/blog/investments/articles/FibonacciandtheGoldenRatio/))_
+```
+
+***(√0.618 - 0.618) x 1000  = (0.786 - 0.618) x 1000 = 0.168 x 1000 = 168 = π(1000)***
+
+[![24-digital root](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://eq19.github.io/addition/#the-24-cells-hexagon)
+
 Within these 1000 primes there will be fractions which end up with _[168 identities](https://eq19.github.io/identition/#the-powers-of-pi)_. This will be the same structure as the seven (7) pàrtitions of _[addition zones](https://eq19.github.io/addition/)_. 
 
 ```note
@@ -694,27 +715,6 @@ The primes will start by π(π(π(1000th prime)))+1 as the 40th prime
 This 1000 primes will become 1000 numbers by 1st layer of the next level
 Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
 ```
-
-The mathematically significant Fibonacci sequence defines a set of ratios which can be used to determine probable entry and exit points.
-
-```note
-Simply stated, the Golden Ratio establishes that the small is to the large as the large is to the whole. This is usually applied to proportions between segments.
-- In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression:[![Phi_division_unity](https://github.com/eq19/maps/assets/8466209/485cc8f8-4964-4d82-8fee-e78b38abfb6a)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
-- The side of a pentagon-pentagram can clearly be seen as in relation to its diagonal as 1: (√5 +1)/2 or 1:φ, the Golden Section:[![golden-ratio-pentagram-lr](https://github.com/eq19/maps/assets/8466209/bbc7688d-d656-4a14-97eb-8bb073b41fea)](https://www.cosmic-core.org/free/article-56-geometry-the-golden-ratio-part-1-introduction/)
-- When you draw all the diagonals in the pentagon you end up with the pentagram. The pentagram shows that the Golden Gnomon, and therefore Golden Ratio, are iteratively contained inside the pentagon:[![Phi_Squared_Circle_Mides](https://github.com/eq19/maps/assets/8466209/9afc48e0-326b-47ee-86fd-68697705d187)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
-- There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://eq19.github.io/exponentiation/#hexagonal-patterns)_, just as they do in nature.  The Fibonacci retracement levels are 0.236, 0.382, ***0.618, and 0.786***.[![Fibonacci retracement](https://user-images.githubusercontent.com/36441664/277129518-a7bfc713-40f5-47a5-9a1d-37c3e3fde1ff.png)](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20)
-  - The key Fibonacci ratio of 61.8% is found by dividing one number in the series by the number that follows it. For example, 21 divided by 34 equals 0.6176, and 55 divided by 89 equals about 0.61798.
-  - The 38.2% ratio is discovered by dividing a number in the series by the number located two spots to the right. For instance, 55 divided by 144 equals approximately 0.38194.
-  - The 23.6% ratio is found by dividing one number in the series by the number that is three places to the right. For example, 8 divided by 34 equals about 0.23529.
-  - The 78.6% level is given by the _[square root](https://youtu.be/K-AvE0B1KMw)_ of 61.8%
-- While not officially a Fibonacci ratio, 0.5 is also commonly referenced (50% is derived not from the Fibonacci sequence but rather from the idea that on average stocks retrace half their earlier movements).
-
-This study cascade culminating in the Fibonacci digital root sequence (also period-24). _([Golden Ratio - Articles](https://www.fnb.co.za/blog/investments/articles/FibonacciandtheGoldenRatio/))_
-```
-
-***(√0.618 - 0.618) x 1000  = (0.786 - 0.618) x 1000 = 0.168 x 1000 = 168 = π(1000)***
-
-[![24-digital root](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://eq19.github.io/addition/#the-24-cells-hexagon)
 
 So when we trace back with [Exponential Zones](https://eq19.github.io/#exponentiation-zones), these 618 and 168 behave themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
 
