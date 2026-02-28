@@ -489,7 +489,7 @@ The MEC 30 transforms this idea from Christian Goldbach into the structure of a 
 
 [![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)](https://eq19.github.io/addition/#77s-structure)
 
-There are more than one version of Standard Model (SM) being developed. Here we are referring to the one that is match to the behaviour of MEC30.
+There are more than one version of Standard Model (SM) being developed. Here we are referring to the _[19 Free Parameters](https://eq19.github.io/exponentiation/#free-parameters)_ that is match to the behaviour of MEC30.
 
 ```note
 The SM was basically developed in 1970-s. It describes the electromagnetic, weak and strong fundamental interactions.
