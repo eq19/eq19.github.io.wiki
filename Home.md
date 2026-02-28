@@ -504,12 +504,12 @@ The Weak bosons interact with both Leptons and Quarks, these are responsible for
 
 |6 QUARKS|no|6 LEPTONS|no|7 BOSONS (GAUGE AND HIGGS)|no|
 |------|---|------|----|--|--|
-|d|19|$$e^-$$|13|$$γ$$: photon|7|
-|u|18|$$ν_e$$|12|$$g$$: gluons|5(6)|
-|s|17|$$μ^-$$|11|$$H^0$$: Higgs boson|4|
-|c|16|$$ν_μ$$|10|$$W^+$$: positively charged|3|
-|b|15|$$τ^-$$|9|$$W^-$$: negatively charged|2|
-|t|14|$$ν_τ$$|8|$$Z^0$$: neutral weak boson|1|
+|d: Down|19|$$e^-$$|13|$$γ$$: photon|7|
+|u: Up|18|$$ν_e$$|12|$$g$$: gluons|5(6)|
+|s: Strange|17|$$μ^-$$|11|$$H^0$$: Higgs boson|4|
+|c: Charm|16|$$ν_μ$$|10|$$W^+$$: positively charged|3|
+|b: Bottom|15|$$τ^-$$|9|$$W^-$$: negatively charged|2|
+|t: Top|14|$$ν_τ$$|8|$$Z^0$$: neutral weak boson|1|
 
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
 
