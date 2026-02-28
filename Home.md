@@ -672,6 +672,29 @@ However, the exact nature of the relationship between primes and the Golden rati
 
 [![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
 
+Within these 1000 primes there will be fractions which end up with _[168 identities](https://eq19.github.io/identition/#the-powers-of-pi)_. This will be the same structure as the seven (7) pàrtitions of _[addition zones](https://eq19.github.io/addition/)_. 
+
+```note
+The first 1000 prime numbers are silently screaming: "Pay attention to us, for we hold the secret to the distribution of all primes!" We heard the call, and with 'strange coincidences' leading the way have discovered compelling evidence that the 1000th prime number, 7919, is the perfectly positioned cornerstone of a mathematical object with highly organized substructures and stunning reflectional symmetries. _([PrimesDemystified](https://www.primesdemystified.com/First1000Primes.html))_
+```
+
+```liquid
+1st layer:
+It has a total of 1000 numbers
+Total primes = π(1000) = 168 primes
+
+2nd layer:
+It will start by π(168)+1 as the 40th prime
+It has 100x100 numbers or π(π(10000)) = 201 primes
+Total cum primes = 168 + (201-40) = 168+161 = 329 primes
+
+3rd layer:
+Behave reversal to 2nd layer which has a total of 329 primes
+The primes will start by π(π(π(1000th prime)))+1 as the 40th prime
+This 1000 primes will become 1000 numbers by 1st layer of the next level
+Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
+```
+
 The mathematically significant Fibonacci sequence defines a set of ratios which can be used to determine probable entry and exit points.
 
 ```note
