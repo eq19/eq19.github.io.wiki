@@ -509,8 +509,8 @@ _Rearrangement of [StandardModel](https://github.com/bin-wu-phys/StandardModel/b
 |d: Down|19|$$e^-$$: electron|13|$$γ$$: photon|7|
 |u: Up|18|$$ν_e$$: $$e$$ neutrino|12|$$g$$: gluons|5(6)|
 |s: Strange|17|$$μ^-$$: muon|11|$$H^0$$: Higgs boson|4|
-|c: Charm|16|$$ν_μ$$: $$μ$$ neutrino|10|$$W^+$$: (+) charged weak boson|3|
-|b: Bottom|15|$$τ^-$$: tau|9|$$W^-$$: (-) charged weak boson|2|
+|c: Charm|16|$$ν_μ$$: $$μ$$ neutrino|10|$$W^+$$: positively charged weak boson|3|
+|b: Bottom|15|$$τ^-$$: tau|9|$$W^-$$: negatively charged weak boson|2|
 |t: Top|14|$$ν_τ$$: $$τ$$ neutrino|8|$$Z^0$$: neutral weak boson|1|
 
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
@@ -693,7 +693,7 @@ This study cascade culminating in the Fibonacci digital root sequence (also peri
 
 [![24-digital root](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://eq19.github.io/addition/#the-24-cells-hexagon)
 
-So when we trace back with [Exponential Zones](https://eq19.github.io/#exponentiation-zones), these 618 and 168 behave as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
+So when we trace back with [Exponential Zones](https://eq19.github.io/#exponentiation-zones), these 618 and 168 behave themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
 
 ```note
 I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. ***Phi and its members have a pisano period if the resulting fractional numbers are truncated***. _([Prime Hexagon](https://youtu.be/fQL4KRH3wUQ))_.
