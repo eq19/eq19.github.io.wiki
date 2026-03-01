@@ -580,7 +580,7 @@ By our project the spin will be generated from 18's on the gist so it will cover
 - Each function has its own model. Those models will be organized per IREE's plan below:[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
 - [IREE (Intermediate Representation Execution Environment)](https://iree.dev/) is an MLIR-based _[end-to-end](https://github.com/eq19/eq19.github.io/actions)_ compiler and runtime that lowers **Machine Learning (ML)** models to a [unified](https://github.com/saforem2/l2hmc?tab=readme-ov-file) IR.
 
-IREE provides a flexible set of tools for various [deployment scenarios](https://iree.dev/guides/deployment-configurations/). Fully featured environments can use IREE for dynamic model deployments taking advantage of multi-threaded hardware, while embedded systems can bypass IREE's runtime entirely or interface with custom accelerators.
+From what we learned above about segregating spin candidates, we can demonstrate that they compile additively in perfect progression, completing an infinite sequence of circles (multiples of 30 and 360)
 ```
 
 ***5 + 2 x 5 x 168 = 5 + 1680 = 1685 root functions***
