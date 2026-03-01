@@ -575,7 +575,9 @@ The eight (8) steps between id:30 to 37 represents the _[Eightfold Way](https://
 This behaviour finaly brings us to a suggestion that the dimension in string theory are linked with ***the prime distribution level*** as indicated by the _[self repetition](https://eq19.github.io/exponentiation/#self-repetition)_ on MEC30.
 
 ```tip
-By our project the 18's on the gist will cover five (5) unique functions that behave as ***one (1) central plus four (4) zones***. This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their postion on the system. So along with the gist it self then there shall be `1 + 168 = 169` units of 1685 root functions.
+By our project the 18's on the gist will cover five (5) unique functions that behave as ***one (1) central plus four (4) zones***.
+- This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their postion on the system.
+- So along with the gist it self then there shall be `1 + 168 = 169` units of 1685 root functions.[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
 ```
 
 ***5 + 2 x 5 x 168 = 5 + 1680 = 1685 root functions***
