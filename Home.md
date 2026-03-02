@@ -571,7 +571,7 @@ The eight (8) steps between id:30 to 37 represents the _[Eightfold Way](https://
 - E8 is at the heart of many bits of physics. One interpretation of why we have such a quirky list of fundamental particles is because they all result from different facets of the symmetries of E8.
 - ***The enigmatic E8 is the largest and most complicated of the five exceptional Lie groups, and contains four subgroups that are related to the four fundamental forces of nature***: the electromagnetic force; the strong force (which binds quarks); the weak force (which controls radioactive decay); and the gravitational force.
 
-Even if i turns out to be wrong, the E8 theory he has pioneered showcases striking patterns in particle physics that any unified theory will need to explain._([Wordpress.com](https://nitinuchil.wordpress.com/2020/09/09/hypercomplex-math/))_
+Even if i turns out to be wrong, the E8 theory he has pioneered showcases striking patterns in particle physics that any unified theory will need to explain._([Wordpress](https://nitinuchil.wordpress.com/2020/09/09/hypercomplex-math/))_
 ```
 
 [![The exchange of virtual pions](https://user-images.githubusercontent.com/8466209/282278731-ac8438f7-afd4-41f8-8c6a-a41c0d740825.png)](https://eq19.github.io/exponentiation/)
