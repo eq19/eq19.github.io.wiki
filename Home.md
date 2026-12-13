@@ -425,7 +425,7 @@ Riemann later extended the definition of zeta(s) to all complex numbers (***exce
 The unproved Riemann hypothesis is that all of the nontrivial zeros are actually on the critical line _([primes.utm.edu](https://primes.utm.edu/notes/rh.html))_.
 ```
 
-[![zeta function](https://user-images.githubusercontent.com/8466209/219720444-e5ba30ac-e000-4c85-8678-186676b93d2b.png)](https://primes.utm.edu/notes/rh.html)
+[![zeta function](https://github.com/user-attachments/assets/84a0beed-1c42-4eae-9c4a-5e49e825d7bd)](https://primes.utm.edu/notes/rh.html)
 
 If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
 
