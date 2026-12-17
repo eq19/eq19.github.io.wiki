@@ -523,6 +523,14 @@ The (3) layers represents generation in the [Standard Model](https://en.wikipedi
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://eq19.github.io/grammar/identition/)
 
+So when we trace back with Additional Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
+
+```note
+I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. ***Phi and its members have a pisano period if the resulting fractional numbers are truncated***. _([Prime Hexagon](https://youtu.be/fQL4KRH3wUQ))_.
+```
+
+[![truncated fractional numbers](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://eq19.github.io/identition/#the-powers-of-pi)
+
 This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 
 ## Exponentiation Zones
@@ -714,14 +722,6 @@ Even if i turns out to be wrong, the E8 theory he has pioneered showcases striki
 ```
 
 [![The exchange of virtual pions](https://user-images.githubusercontent.com/8466209/282278731-ac8438f7-afd4-41f8-8c6a-a41c0d740825.png)](https://eq19.github.io/exponentiation/)
-
-So when we trace back with [Exponential Zones](https://eq19.github.io/#exponentiation-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
-
-```note
-I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. ***Phi and its members have a pisano period if the resulting fractional numbers are truncated***. _([Prime Hexagon](https://youtu.be/fQL4KRH3wUQ))_.
-```
-
-[![truncated fractional numbers](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://eq19.github.io/identition/#the-powers-of-pi)
 
 In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression
 
