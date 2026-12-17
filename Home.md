@@ -367,8 +367,6 @@ By the _[multiplication zones](https://eq19.github.io/#multiplication-zones)_ on
 
 [![extended branes](https://github.com/eq19/maps/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://eq19.github.io/addition/)
 
-This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
-
 ## Multiplication Zones
 
 By our project the rotation as above is iterated back into [Additional Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
@@ -487,6 +485,8 @@ The (3) layers represents generation in the [Standard Model](https://en.wikipedi
 ```
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://eq19.github.io/grammar/identition/)
+
+This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 
 ## Exponentiation Zones
 
