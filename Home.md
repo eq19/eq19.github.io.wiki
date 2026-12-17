@@ -371,6 +371,117 @@ This path is being applied as you can find on the left sidebar. (Please change t
 
 ## Multiplication Zones
 
+By our project the rotation as above is iterated back into [Additional Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
+
+```tip
+The _[Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle)_ is in someways a 3D version of the [Mobius strip](https://en.wikipedia.org/wiki/M%C3%B6bius_strip). Even though it exists in 3 dimensions, to make a true one you need to “fold through” the ***[4th dimension](https://en.wikipedia.org/wiki/Four-dimensional_space)***. Suppose for clarification that we adopt time as that fourth dimension.
+```
+
+```
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+ 
+layer | node | sub |  i  |  f
+------+------+-----+----------           ✓
+      |      |     |  1  | ----------‹ 289® ‹--------
+      |      |  1  +-----+                           |    
+      |  1   |     |  2  | (5)                       |
+      |      |-----+-----+                           |
+      |      |     |  3  |                           |
+  1   +------+  2  +-----+----                       |
+      |      |     |  4  |                           |
+      |      +-----+-----+                           |
+      |  2   |     |  5  | (7)                       |
+      |      |  3  +-----+                           |
+      |      |     |  6  |                          11s
+------+------+-----+-----+------      } (36)         |
+      |      |     |  7  |                           |
+      |      |  4  +-----+                           |
+      |  3   |     |  8  | (11)                      |
+      |      +-----+-----+                           |
+      |      |     |  9  |                           |
+  2   +------|  5  +-----+-----                      |
+      |      |     |  10 |                           |
+      |      |-----+-----+               ✓           |
+      |  4   |     |  11 | (13) -----› 329® ›---------
+      |      |  6  +-----+               ✓
+      |      |     |  12 |-----------‹ 169® ‹--------
+------+------+-----+-----+------------               |
+      |      |     |  13 |                           |
+      |      |  7  +-----+                           |
+      |  5   |     |  14 | (17)                      |
+      |      |-----+-----+                           |
+      |      |     |  15 |                           7s
+  3   +------+  8  +-----+-----       } (36)         |
+      |      |     |  16 |                           |
+      |      |-----+-----+                           |
+      |  6   |     |  17 | (19)                      |
+      |      |  9  +-----+               ✓           |
+      |      |     |  18 | ----------› 359® ›--------
+------|------|-----+-----+------
+```
+
+The Golden Ratio "symbolically links each new generation to its ancestors, preserving the continuity of relationship as the means for retracing its lineage."
+
+```note
+There is a fascinating connection between prime numbers and the Golden ratio.
+- The Golden ratio is an irrational number, which means that it cannot be expressed as a ratio of two integers. However, it can be approximated by dividing consecutive Fibonacci numbers.
+- Additionally, it has been observed that the frequency of prime numbers in certain sequences related to the Golden ratio (such as the continued fraction expansion of the Golden ratio) appears to be higher than in other sequences.
+- Interestingly, the Fibonacci sequence is closely related to prime numbers, as any two consecutive Fibonacci numbers are always coprime.
+
+However, the exact nature of the relationship between primes and the Golden ratio is still an active area of research.
+```
+
+***π(φ x (329 + 289)) = π(φ x 618) = π(1000) = 168 = 169 - 1***
+
+[![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
+
+The mathematically significant Fibonacci sequence defines a set of ratios which can be used to determine probable entry and exit points.
+
+```note
+Simply stated, the Golden Ratio establishes that the small is to the large as the large is to the whole. This is usually applied to proportions between segments.
+- In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression:[![Phi_division_unity](https://github.com/eq19/maps/assets/8466209/485cc8f8-4964-4d82-8fee-e78b38abfb6a)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
+- The side of a pentagon-pentagram can clearly be seen as in relation to its diagonal as 1: (√5 +1)/2 or 1:φ, the Golden Section:[![golden-ratio-pentagram-lr](https://github.com/eq19/maps/assets/8466209/bbc7688d-d656-4a14-97eb-8bb073b41fea)](https://www.cosmic-core.org/free/article-56-geometry-the-golden-ratio-part-1-introduction/)
+- When you draw all the diagonals in the pentagon you end up with the pentagram. The pentagram shows that the Golden Gnomon, and therefore Golden Ratio, are iteratively contained inside the pentagon:[![Phi_Squared_Circle_Mides](https://github.com/eq19/maps/assets/8466209/9afc48e0-326b-47ee-86fd-68697705d187)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
+- There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://eq19.github.io/exponentiation/#hexagonal-patterns)_, just as they do in nature.  The Fibonacci retracement levels are 0.236, 0.382, ***0.618, and 0.786***.[![Fibonacci retracement](https://user-images.githubusercontent.com/36441664/277129518-a7bfc713-40f5-47a5-9a1d-37c3e3fde1ff.png)](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20)
+  - The key Fibonacci ratio of 61.8% is found by dividing one number in the series by the number that follows it. For example, 21 divided by 34 equals 0.6176, and 55 divided by 89 equals about 0.61798.
+  - The 38.2% ratio is discovered by dividing a number in the series by the number located two spots to the right. For instance, 55 divided by 144 equals approximately 0.38194.
+  - The 23.6% ratio is found by dividing one number in the series by the number that is three places to the right. For example, 8 divided by 34 equals about 0.23529.
+  - The 78.6% level is given by the _[square root](https://youtu.be/K-AvE0B1KMw)_ of 61.8%
+- While not officially a Fibonacci ratio, 0.5 is also commonly referenced (50% is derived not from the Fibonacci sequence but rather from the idea that on average stocks retrace half their earlier movements).
+
+This study cascade culminating in the Fibonacci digital root sequence (also period-24). _([Golden Ratio - Articles](https://www.fnb.co.za/blog/investments/articles/FibonacciandtheGoldenRatio/))_
+```
+
+***(√0.618 - 0.618) x 1000  = (0.786 - 0.618) x 1000 = 0.168 x 1000 = 168 = π(1000)***
+
+[![24-digital root](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://eq19.github.io/addition/#the-24-cells-hexagon)
+
+Within these 1000 primes there will be fractions which end up with _[168 identities](https://eq19.github.io/identition/#the-powers-of-pi)_. This will be the same structure as the seven (7) pàrtitions of _[addition zones](https://eq19.github.io/addition/)_. 
+
+```note
+The first 1000 prime numbers are silently screaming: "Pay attention to us, for we hold the secret to the distribution of all primes!" We heard the call, and with 'strange coincidences' leading the way have discovered compelling evidence that the 1000th prime number, 7919, is the perfectly positioned cornerstone of a mathematical object with highly organized substructures and stunning reflectional symmetries. _([PrimesDemystified](https://www.primesdemystified.com/First1000Primes.html))_
+```
+
+```liquid
+1st layer (addition):
+It has a total of 1000 numbers
+Total primes = π(1000) = 168 primes
+
+2nd layer (multiplication):
+It will start by π(168)+1 as the 40th prime
+It has 100x100 numbers or π(π(10000)) = 201 primes
+Total cum primes = 168 + (201-40) = 168+161 = 329 primes
+
+3rd layer (conduct exponentially):
+Behave reversal to 2nd layer which has a total of 329 primes
+The primes will start by π(π(π(1000th prime)))+1 as the 40th prime
+This 1000 primes will become 1000 numbers by 1st layer of the next level
+Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
+```
+
+## Exponentiation Zones
+
 As you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
 
 ```tip
@@ -467,7 +578,7 @@ The finiteness position of Euler's identity by the said _MEC30_ opens up the pos
 
 By our project, these 37 files are located within _[the wiki of main repository](https://github.com/eq19/eq19.github.io/wiki)_ and organized by [the 18's structure](https://eq19.github.io/addition/#structure-true-prime-pairs) located per the _[18 files of  project gist](https://gist.github.com/eq19)_.
 
-## Exponentiation Zones
+## Identition Zones
 
 The cyclic behaviors of MEC30 are represented by the pure numerical of the 8 × 8 square product positions that sets continues infinitely.
 
@@ -595,117 +706,6 @@ If we take the Modulo 30 Prime Spiral Sieve and expand it to ***Modulo 360***, w
 [![16 squares](https://github.com/eq19/maps/assets/8466209/efe55c6d-926c-47bb-80db-7d892eb3f103)](https://www.primesdemystified.com/)
 
 During this interchange, the two 16-plets will be crossing over and farther apart but they are more likely to ***[stick together](https://eq19.github.io/multiplication/#fractal-dimensions)*** and not switch places.
-
-## Identition Zones
-
-By our project the rotation as above is iterated back into [Additional Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
-
-```tip
-The _[Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle)_ is in someways a 3D version of the [Mobius strip](https://en.wikipedia.org/wiki/M%C3%B6bius_strip). Even though it exists in 3 dimensions, to make a true one you need to “fold through” the ***[4th dimension](https://en.wikipedia.org/wiki/Four-dimensional_space)***. Suppose for clarification that we adopt time as that fourth dimension.
-```
-
-```
-$True Prime Pairs:
-(5,7), (11,13), (17,19)
- 
-layer | node | sub |  i  |  f
-------+------+-----+----------           ✓
-      |      |     |  1  | ----------‹ 289® ‹--------
-      |      |  1  +-----+                           |    
-      |  1   |     |  2  | (5)                       |
-      |      |-----+-----+                           |
-      |      |     |  3  |                           |
-  1   +------+  2  +-----+----                       |
-      |      |     |  4  |                           |
-      |      +-----+-----+                           |
-      |  2   |     |  5  | (7)                       |
-      |      |  3  +-----+                           |
-      |      |     |  6  |                          11s
-------+------+-----+-----+------      } (36)         |
-      |      |     |  7  |                           |
-      |      |  4  +-----+                           |
-      |  3   |     |  8  | (11)                      |
-      |      +-----+-----+                           |
-      |      |     |  9  |                           |
-  2   +------|  5  +-----+-----                      |
-      |      |     |  10 |                           |
-      |      |-----+-----+               ✓           |
-      |  4   |     |  11 | (13) -----› 329® ›---------
-      |      |  6  +-----+               ✓
-      |      |     |  12 |-----------‹ 169® ‹--------
-------+------+-----+-----+------------               |
-      |      |     |  13 |                           |
-      |      |  7  +-----+                           |
-      |  5   |     |  14 | (17)                      |
-      |      |-----+-----+                           |
-      |      |     |  15 |                           7s
-  3   +------+  8  +-----+-----       } (36)         |
-      |      |     |  16 |                           |
-      |      |-----+-----+                           |
-      |  6   |     |  17 | (19)                      |
-      |      |  9  +-----+               ✓           |
-      |      |     |  18 | ----------› 359® ›--------
-------|------|-----+-----+------
-```
-
-The Golden Ratio "symbolically links each new generation to its ancestors, preserving the continuity of relationship as the means for retracing its lineage."
-
-```note
-There is a fascinating connection between prime numbers and the Golden ratio.
-- The Golden ratio is an irrational number, which means that it cannot be expressed as a ratio of two integers. However, it can be approximated by dividing consecutive Fibonacci numbers.
-- Additionally, it has been observed that the frequency of prime numbers in certain sequences related to the Golden ratio (such as the continued fraction expansion of the Golden ratio) appears to be higher than in other sequences.
-- Interestingly, the Fibonacci sequence is closely related to prime numbers, as any two consecutive Fibonacci numbers are always coprime.
-
-However, the exact nature of the relationship between primes and the Golden ratio is still an active area of research.
-```
-
-***π(φ x (329 + 289)) = π(φ x 618) = π(1000) = 168 = 169 - 1***
-
-[![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
-
-The mathematically significant Fibonacci sequence defines a set of ratios which can be used to determine probable entry and exit points.
-
-```note
-Simply stated, the Golden Ratio establishes that the small is to the large as the large is to the whole. This is usually applied to proportions between segments.
-- In the special case of a unit segment, the Golden Ratio provides the only way to divide unity in two parts that are in a geometric progression:[![Phi_division_unity](https://github.com/eq19/maps/assets/8466209/485cc8f8-4964-4d82-8fee-e78b38abfb6a)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
-- The side of a pentagon-pentagram can clearly be seen as in relation to its diagonal as 1: (√5 +1)/2 or 1:φ, the Golden Section:[![golden-ratio-pentagram-lr](https://github.com/eq19/maps/assets/8466209/bbc7688d-d656-4a14-97eb-8bb073b41fea)](https://www.cosmic-core.org/free/article-56-geometry-the-golden-ratio-part-1-introduction/)
-- When you draw all the diagonals in the pentagon you end up with the pentagram. The pentagram shows that the Golden Gnomon, and therefore Golden Ratio, are iteratively contained inside the pentagon:[![Phi_Squared_Circle_Mides](https://github.com/eq19/maps/assets/8466209/9afc48e0-326b-47ee-86fd-68697705d187)](https://www.sacred-geometry.es/?q=en/content/golden-ratio)
-- There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://eq19.github.io/exponentiation/#hexagonal-patterns)_, just as they do in nature.  The Fibonacci retracement levels are 0.236, 0.382, ***0.618, and 0.786***.[![Fibonacci retracement](https://user-images.githubusercontent.com/36441664/277129518-a7bfc713-40f5-47a5-9a1d-37c3e3fde1ff.png)](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20)
-  - The key Fibonacci ratio of 61.8% is found by dividing one number in the series by the number that follows it. For example, 21 divided by 34 equals 0.6176, and 55 divided by 89 equals about 0.61798.
-  - The 38.2% ratio is discovered by dividing a number in the series by the number located two spots to the right. For instance, 55 divided by 144 equals approximately 0.38194.
-  - The 23.6% ratio is found by dividing one number in the series by the number that is three places to the right. For example, 8 divided by 34 equals about 0.23529.
-  - The 78.6% level is given by the _[square root](https://youtu.be/K-AvE0B1KMw)_ of 61.8%
-- While not officially a Fibonacci ratio, 0.5 is also commonly referenced (50% is derived not from the Fibonacci sequence but rather from the idea that on average stocks retrace half their earlier movements).
-
-This study cascade culminating in the Fibonacci digital root sequence (also period-24). _([Golden Ratio - Articles](https://www.fnb.co.za/blog/investments/articles/FibonacciandtheGoldenRatio/))_
-```
-
-***(√0.618 - 0.618) x 1000  = (0.786 - 0.618) x 1000 = 0.168 x 1000 = 168 = π(1000)***
-
-[![24-digital root](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://eq19.github.io/addition/#the-24-cells-hexagon)
-
-Within these 1000 primes there will be fractions which end up with _[168 identities](https://eq19.github.io/identition/#the-powers-of-pi)_. This will be the same structure as the seven (7) pàrtitions of _[addition zones](https://eq19.github.io/addition/)_. 
-
-```note
-The first 1000 prime numbers are silently screaming: "Pay attention to us, for we hold the secret to the distribution of all primes!" We heard the call, and with 'strange coincidences' leading the way have discovered compelling evidence that the 1000th prime number, 7919, is the perfectly positioned cornerstone of a mathematical object with highly organized substructures and stunning reflectional symmetries. _([PrimesDemystified](https://www.primesdemystified.com/First1000Primes.html))_
-```
-
-```liquid
-1st layer (addition):
-It has a total of 1000 numbers
-Total primes = π(1000) = 168 primes
-
-2nd layer (multiplication):
-It will start by π(168)+1 as the 40th prime
-It has 100x100 numbers or π(π(10000)) = 201 primes
-Total cum primes = 168 + (201-40) = 168+161 = 329 primes
-
-3rd layer (conduct exponentially):
-Behave reversal to 2nd layer which has a total of 329 primes
-The primes will start by π(π(π(1000th prime)))+1 as the 40th prime
-This 1000 primes will become 1000 numbers by 1st layer of the next level
-Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
-```
 
 So when we trace back with [Exponential Zones](https://eq19.github.io/#exponentiation-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
 
