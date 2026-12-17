@@ -523,7 +523,7 @@ The (3) layers represents generation in the [Standard Model](https://en.wikipedi
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://eq19.github.io/grammar/identition/)
 
-So when we trace back with Additional Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
+So when we trace back with [Additional Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
 
 ```note
 I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. ***Phi and its members have a pisano period if the resulting fractional numbers are truncated***. _([Prime Hexagon](https://youtu.be/fQL4KRH3wUQ))_.
