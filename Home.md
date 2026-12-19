@@ -377,7 +377,7 @@ I wondered if that property might hold for the incremental powers of phi as well
 
 This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 
-## Exponentiation Zones
+## Multiplication Zones
 
 As you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
 
@@ -488,7 +488,7 @@ In this one system, reproduced as an icon, we can show the distribution profile 
 
 This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.
 
-## Identition Zones
+## Exponentiation Zones
 
 The cyclic behaviors of MEC30 are represented by the pure numerical of the 8 × 8 square product positions that sets continues infinitely.
 
@@ -605,7 +605,7 @@ If we take the Modulo 30 Prime Spiral Sieve and expand it to ***Modulo 360***, w
 
 During this interchange, the two 16-plets will be crossing over and farther apart but they are more likely to ***[stick together](https://eq19.github.io/multiplication/#fractal-dimensions)*** and not switch places.
 
-## Multiplication Zones
+## Identition Zones
 
 By our project the rotation as above is iterated back into [Additional Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
 
